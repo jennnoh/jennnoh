@@ -14,13 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Welcome to my GitHub! 👋
+# Hi there, welcome to my GitHub! 👋
 
 Hi! I'm Jenny, currently working on all things data at the OECD in Paris.
 
-I studied Statistics at the University of Toronto with minors in Computer Science and Psychology. I'm interested in data visualization and human-computer interaction (HCI), especially how people make sense of data and how technology can support human judgement.
+I studied Statistics at the University of Toronto with minors in Computer Science and Psychology. These days, I'm especially interested in data visualization and human-computer interaction (HCI). I care about building data systems that are actually useful and understandable to people.
 
-My work at the OECD revolves around international development finance data, from data analysis to developing interactive tools for policy research. I also explore how AI can help us work with data more effectively.
+At the OECD, I work with international development finance data and build interactive tools and visualizations. I've also been exploring AI-assisted workflows to make data analysis and quality checks more efficient. I enjoy doing research on how people interpret and critique data visualizations.
+
+More broadly, I'm curious about how computational tools can help people make better decisions, especially in public and social contexts!
 
 ### Things I code with
 
