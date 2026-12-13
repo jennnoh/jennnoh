@@ -16,13 +16,11 @@ Here are some ideas to get you started:
 -->
 # Hi there, welcome to my GitHub! 👋
 
-Hi! I'm Jenny, currently working on all things data at the OECD in Paris.
+I'm Jenny, and I'm currently working on all things data at the OECD in Paris!
 
 I studied Statistics at the University of Toronto with minors in Computer Science and Psychology. These days, I'm especially interested in data visualization and human-computer interaction (HCI). I care about building data systems that are actually useful and understandable to people.
 
-At the OECD, I work with international development finance data and build interactive tools and visualizations. I've also been exploring AI-assisted workflows to make data analysis and quality checks more efficient. I enjoy doing research on how people interpret and critique data visualizations.
-
-More broadly, I'm curious about how computational tools can help people make better decisions, especially in public and social contexts!
+At the OECD, I work with international development finance data and build interactive tools and visualizations. I've also been exploring AI-assisted workflows to make data analysis and quality checks more efficient 👀
 
 ### Things I code with
 
