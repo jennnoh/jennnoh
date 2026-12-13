@@ -14,16 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi there, welcome to my GitHub! 👋
+# Welcome to my GitHub! 👋
 
-Hi! I'm Jenny, a Data & Policy Analyst (Young Associate) at the OECD in Paris, where I work with data, technology, and public policy.
+Hi! I'm Jenny, currently working on all things data at the OECD in Paris.
 
-I studied Statistics at the University of Toronto, with minors in Computer Science and Psychology. These days, I'm especially interested in data visualization, human-computer interaction, machine learning, and how we can build data systems that are actually useful and understandable to people.
+I studied Statistics at the University of Toronto with minors in Computer Science and Psychology. I'm interested in data visualization and human-computer interaction (HCI), especially how people make sense of data and how technology can support human judgement.
 
-At the OECD, I work with development finance data, build data tools and interactive visualizations, and experiment with AI-assisted workflows to make data analysis and quality checks more efficient. I also enjoy doing research around how people interpret, critique, and interact with data and visualizations.
-
-More broadly, I'm curious about how computational tools can help people make better decisions, especially in public and social contexts!
-
+My work at the OECD revolves around international development finance data, from data analysis to developing interactive tools for policy research. I also explore how AI can help us work with data more effectively.
 
 ### Things I code with
 
@@ -41,17 +38,11 @@ More broadly, I'm curious about how computational tools can help people make bet
 
 ### What I'm interested in
 
-- 📊 Data visualization & human-centered data systems
+- 📊 Data visualization & human-centred data systems
 - 🧠 Human-computer interaction
-- 🌍 Technology for public and social impact
-- 🔎 Computational social science
+- 🌍 Data & technology for good
+- 💭 Philosophy
 - 📷 Photography
 - 🎹 Music
 - 🐶 Dogs
 - 🌅 Chasing good sunsets
-
-### Currently
-
-- 💼 Working with development finance data and data systems at the OECD
-- 🔬 Exploring how people critique, interpret, and interact with visualizations and AI-mediated systems
-- 🛠️ Building tools and visualizations that make complex data easier to work with
