@@ -36,9 +36,10 @@ I studied 📊 at the University of Toronto with minors in 💻 and 🧠. These 
 
 ### What I'm interested in
 
-- 📊 Data visualization & human-centred data systems
-- 🧠 Human-computer interaction
+- 📈 Data visualization & human-centred data systems
+- 🤝 Human-computer interaction
 - 🌍 Data & technology for good
+- 🌱 Learning new things
 - 💭 Philosophy
 - 📷 Photography
 - 🎹 Music
